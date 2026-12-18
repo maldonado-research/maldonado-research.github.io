@@ -1,0 +1,28 @@
+#timing-lab {
+  margin: 1.7rem 0; padding: clamp(16px, 4vw, 30px); border: 1px solid var(--line);
+  background: var(--white); border-radius: 5px; font-variant-numeric: tabular-nums;
+}
+#timing-lab h3 {font: 1.45rem/1.25 Georgia, serif;}
+#timing-lab p {font-size: .94rem; margin: .65rem 0 1.3rem;}
+#timing-lab .tl-row, #timing-lab .tl-key {display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; font-size:.9rem;}
+#timing-lab .tl-row {justify-content:space-between; margin:.65rem 0;}
+#timing-lab .tl-actions {justify-content:flex-start;}
+#timing-lab button, #timing-lab select {
+  border:1px solid var(--accent); color:var(--accent); background:transparent; font:inherit;
+  font-weight:600; border-radius:.3rem; padding:.55rem .75rem; min-height:44px; cursor:pointer;
+}
+#timing-lab #tl-best {background:var(--accent); color:#fff;}
+#timing-lab button:hover {box-shadow:0 0 0 2px var(--line);}
+#timing-lab :focus-visible {outline:3px solid var(--warm); outline-offset:3px;}
+#timing-lab input {width:100%; margin:0; height:30px; accent-color:var(--accent); cursor:pointer;}
+#timing-lab output {color:var(--ink); font-weight:650;}
+#timing-lab .tl-result {display:flex; gap:1rem; flex-wrap:wrap; border-block:1px solid var(--line); margin:1.2rem 0; padding:.9rem 0;}
+#timing-lab .tl-result div {flex:1 1 95px;}
+#timing-lab .tl-result span {display:block; font-size:.8rem; color:var(--body);}
+#timing-lab strong {font:clamp(1.3rem,4vw,2rem)/1.3 Georgia,serif; color:var(--ink);}
+#timing-lab #tl-peak {color:#984820;}
+#timing-lab .tl-key {font-size:.82rem; column-gap:1.3rem;}
+#timing-lab .tl-key span::before {display:inline-block; content:""; width:20px; border-top:2px dashed #245843; margin-right:7px; vertical-align:middle;}
+#timing-lab .tl-key span + span::before {border-top:3px solid #aa4d1f;}
+#timing-lab svg {display:block; width:100%; height:245px; font:12px sans-serif; fill:var(--body);}
+#timing-lab p.tl-note {font-size:.83rem; margin-bottom:0;}
