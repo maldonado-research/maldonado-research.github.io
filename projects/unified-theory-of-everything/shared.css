@@ -1,0 +1,29 @@
+#shared-lab {
+  margin:1.65rem 0; padding:clamp(16px,4vw,28px); border:1px solid var(--line);
+  border-radius:5px; background:var(--white); font-variant-numeric:tabular-nums;
+}
+#shared-lab h3 {margin:0 0 .65rem; font:1.5rem/1.2 Georgia,serif;}
+#shared-lab p {font-size:.91rem; margin:.6rem 0 1rem;}
+#shared-lab [role="group"] {display:flex; flex-wrap:wrap; gap:.45rem; margin:1rem 0;}
+#shared-lab button {
+  background:none; border:1px solid var(--accent); font:600 .91rem sans-serif;
+  padding:.45rem .8rem; border-radius:.25rem; cursor:pointer; color:var(--accent); min-height:44px;
+}
+#shared-lab button[aria-pressed=true] {background:var(--accent);color:white;}
+#shared-lab button:hover {box-shadow:0 0 0 2px var(--line);}
+#shared-lab :focus-visible {outline:3px solid var(--warm);outline-offset:3px;}
+#shared-lab .sh-result {display:flex; align-items:center; flex-wrap:wrap; gap:.35rem 1rem;
+  font-size:.92rem; padding:.7rem 0; margin:1rem 0; border-block:1px solid var(--line);}
+#shared-lab output {color:#994119; font:clamp(1.65rem,4vw,2.3rem)/1.15 Georgia,serif;}
+#shared-lab svg {display:block; width:100%; height:245px; font:12px sans-serif; fill:var(--body);}
+#shared-lab label {display:flex; align-items:center; gap:.55rem; font-size:.91rem; cursor:pointer; min-height:44px;}
+#shared-lab input {margin:0; width:1.1rem; height:1.1rem; accent-color:var(--accent);}
+#shared-lab .sh-axis {margin:0; font-size:.79rem; text-align:center;}
+#shared-lab .sh-key {font-size:.83rem;margin:.25rem 0;}
+#shared-lab .sh-key::before {content:"";display:inline-block;width:18px;border-top:3px solid #aa4d1f;vertical-align:middle;margin-right:6px;}
+#shared-lab .sh-key span:not([hidden])::before {content:"";display:inline-block;width:18px;border-top:2px dashed var(--accent);vertical-align:middle;margin:0 6px 0 15px;}
+@media(max-width:480px){
+  #shared-lab [role="group"] {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
+  #shared-lab button {padding:.4rem .25rem;}
+  #shared-lab button:first-child {grid-column:span 2;}
+}
