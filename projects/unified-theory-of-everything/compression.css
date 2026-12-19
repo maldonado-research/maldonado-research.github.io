@@ -1,0 +1,67 @@
+#compression-lab:not([hidden]) + #compression-static { display: none; }
+#compression-lab {
+  --curve: #007268;
+  container-type: inline-size;
+  margin: 1.65rem 0;
+  padding: clamp(16px, 4vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--white);
+  font-variant-numeric: tabular-nums;
+}
+#compression-lab[data-mode="fixed"] { --curve: #994119; }
+#compression-lab h3 { margin: 0; font: 1.5rem/1.2 Georgia, serif; }
+#compression-lab p { font-size: .91rem; margin: .6rem 0 1rem; }
+#compression-lab .cr-controls, #compression-lab .cr-stats {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: .75rem 1rem;
+  font-size: .91rem;
+  font-weight: 600;
+}
+#compression-lab button, #compression-lab select {
+  min-height: 44px;
+  min-width: 44px;
+  font: 600 .91rem sans-serif;
+  background: var(--white);
+  border: 1px solid var(--accent);
+  border-radius: .25rem;
+  padding: .45rem .25rem;
+  color: var(--accent);
+  cursor: pointer;
+}
+#compression-lab select { display: block; width: 100%; padding-left: .6rem; margin-top: .25rem; }
+#compression-lab .cr-modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; margin-top: .25rem; }
+#compression-lab button:hover { box-shadow: 0 0 0 2px var(--line); }
+#compression-lab button[aria-pressed="true"] { background: var(--curve); color: white; border-color: var(--curve); }
+#compression-lab :focus-visible { outline: 3px solid var(--warm); outline-offset: 3px; }
+#compression-lab #compression-detail { min-height: 3.4em; margin-bottom: 0; }
+#compression-lab .cr-stats { padding: .85rem 0; border-block: 1px solid var(--line); }
+#compression-lab .cr-stats strong { display: block; font: clamp(1.5rem, 4vw, 2.05rem)/1.23 Georgia, serif; }
+#compression-lab #compression-peak, #compression-lab #compression-unit,
+#compression-lab #compression-value { color: var(--curve); font-weight: 600; }
+#compression-lab #compression-peak { font-weight: 400; }
+#compression-lab #compression-unit { font-size: 1.08em; }
+#compression-lab .cr-scale { margin-bottom: 0; }
+#compression-lab svg { display: block; width: 100%; height: 220px; font: 12px sans-serif; fill: var(--body); }
+#compression-lab .cr-reading {
+  display: flex;
+  gap: .2rem .7rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin-top: .35rem;
+  font-size: .92rem;
+}
+#compression-time { display: block; width: 100%; height: 44px; margin: .48rem 0; accent-color: var(--curve); cursor: pointer; }
+#compression-lab #compression-help { margin: 0; font-size: .85rem; }
+#compression-lab .cr-jumps { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; margin-top: 1rem; font-size: .92rem; }
+#compression-lab .cr-jumps button { padding: .45rem .65rem; }
+#compression-lab .cr-jumps button[aria-current] { background: var(--curve); color: white; }
+@container (max-width: 520px) {
+  #compression-lab .cr-controls, #compression-lab .cr-stats { grid-template-columns: minmax(0, 1fr); }
+  #compression-lab #compression-detail { min-height: 4.9em; }
+}
+@container (max-width: 355px) {
+  #compression-lab .cr-reading { display: grid; }
+}
