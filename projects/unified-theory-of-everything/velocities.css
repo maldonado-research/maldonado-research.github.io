@@ -1,0 +1,33 @@
+#vel-lab[hidden], #vel-lab:not([hidden]) + #vel-static {display:none}
+#vel-lab {
+  --rad:#00695e; --mix:#734697; --tan:#ae341b;
+  border:1px solid var(--line); background:var(--white);
+  border-radius:6px; margin:1.5rem 0; padding:clamp(14px,3vw,28px);
+  container-type:inline-size; font-variant-numeric:tabular-nums;
+}
+#vel-lab h3 {margin:0; font:1.55rem/1.2 Georgia,serif}
+#vel-lab p {font-size:.97rem; margin:.7rem 0 1rem}
+#vel-lab .vel-inputs, #vel-lab .vel-legend, #vel-lab .vel-actions {
+  display:grid; gap:.6rem; grid-template-columns:repeat(3,minmax(0,1fr));
+  font-size:.95rem; font-weight:600; margin-top:1rem;
+}
+#vel-lab .vel-inputs {grid-template-columns:1fr 1.1fr;align-items:end;gap:1.25rem}
+#vel-lab :is(select,input,button) {
+  display:block; width:100%; min-height:44px; margin:4px 0 0;
+  accent-color:var(--rad); cursor:pointer; font:600 .96rem sans-serif;
+  color:var(--accent); background:var(--white);
+}
+#vel-lab :is(button,select) {border:1px solid var(--accent); border-radius:5px; padding:.4rem}
+#vel-lab button:hover {background:var(--accent); color:var(--white)}
+#vel-lab :is(button,select,input):focus-visible {outline:3px solid #b76100;outline-offset:2px}
+#vel-lab .vel-legend span {border-top:2px solid; padding:.45rem 0; color:var(--rad)}
+#vel-lab .vel-legend span:nth-child(2) {color:var(--mix)}
+#vel-lab .vel-legend span:nth-child(3) {color:var(--tan)}
+#vel-lab b {display:block; font:600 1.17rem/1.6 sans-serif; font-variant-numeric:tabular-nums}
+#vel-lab svg {display:block; width:100%; height:auto; margin-top:.5rem}
+#vel-lab .vel-scale {text-align:center; font-size:.87rem; line-height:1.4}
+#vel-lab #vel-note {margin:1rem 0 0}
+@container (max-width:495px) {
+  #vel-lab .vel-inputs, #vel-lab .vel-legend, #vel-lab .vel-actions {grid-template-columns:1fr; gap:.3rem}
+  #vel-lab .vel-legend span {display:flex; justify-content:space-between; align-items:center; padding:.12rem 0}
+}
