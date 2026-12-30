@@ -1,0 +1,41 @@
+#orbit-lab[hidden], #orbit-lab:not([hidden]) + #orb-static { display:none; }
+#orbit-lab {
+  --sea:#00695c;
+  --iris:#654094;
+  border:1px solid var(--line);
+  background:var(--white);
+  border-radius:6px;
+  margin:1.5rem 0;
+  padding:clamp(14px,3vw,28px);
+  font-variant-numeric:tabular-nums;
+  container-type:inline-size;
+}
+#orbit-lab h3 {margin:0; font:1.55rem/1.2 Georgia,serif;}
+#orbit-lab p {font-size:.96rem; margin:.65rem 0 1.1rem;}
+#orbit-lab .orb-controls, #orbit-lab .orb-scores {
+  display:grid; gap:1rem; grid-template-columns:1fr 1fr;
+  font-size:.94rem; font-weight:600;
+}
+#orbit-lab .orb-controls { align-items:end; grid-template-columns:1fr 2fr; }
+#orbit-lab :is(select,input,button) {
+  display:block; width:100%; margin:4px 0 0; min-height:44px;
+  color:var(--accent); background:var(--white);
+  font:600 1rem sans-serif; accent-color:var(--sea); cursor:pointer;
+}
+#orbit-lab :is(button,select) {border:1px solid var(--accent); border-radius:4px;padding:.4rem .65rem;}
+#orbit-lab button {width:auto; font-size:.93rem;}
+#orbit-lab button:hover {background:#eef7f5;}
+#orbit-lab output {float:right;color:var(--sea);}
+#orbit-lab .orb-scores {margin-top:1.1rem;color:var(--sea);}
+#orbit-lab .orb-scores div {border-top:2px solid currentColor;padding-top:.6rem;}
+#orbit-lab .orb-scores div + div {color:var(--iris);}
+#orbit-lab strong {display:block;color:inherit;font:600 clamp(1.25rem,4.5cqi,1.95rem)/1.6 Georgia,serif;}
+#orbit-lab svg {display:block;width:100%;max-height:none;overflow:visible;}
+#orbit-lab .orb-note {font-size:.88rem;}
+@container (max-width:410px){
+  #orbit-lab .orb-controls {grid-template-columns:1fr;gap:.75rem;}
+  #orbit-lab .orb-scores {gap:.6rem; font-size:.82rem;}
+}
+@container (max-width:285px){
+  #orbit-lab .orb-scores {grid-template-columns:1fr;}
+}
