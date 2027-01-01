@@ -1,0 +1,25 @@
+#coupled-response figure {margin:1.7rem 0}
+#coupled-response img {width:100%; height:auto; display:block}
+#coupled-response figcaption, #coupled-lab .cp-note {font-size:.93rem; color:#44586b; margin:.55rem 0 0}
+#coupled-lab {margin:1.5rem 0; padding:clamp(14px,3vw,26px); background:white; color:#152f47;
+  border:1px solid var(--line); border-radius:6px; font-variant-numeric: tabular-nums}
+#coupled-lab[hidden] {display:none}
+#coupled-lab h3 {margin:0; font:1.55rem/1.2 Georgia,serif}
+#coupled-lab p {margin:.65rem 0 1rem; font-size:1rem}
+#coupled-lab .cp-input, #coupled-lab dl {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.55rem}
+#coupled-lab label {display:block; font-size:.9rem; font-weight:600}
+#coupled-lab select {display:block; width:100%; border:1px solid #78939e; background:#fff;
+  padding:.5rem .25rem; min-height:44px; border-radius:4px; font:1rem system-ui,sans-serif; color:#112c43; margin-top:.3em}
+#coupled-lab :focus-visible {outline:3px solid #ae4e13; outline-offset:3px}
+#coupled-lab dl {margin:1rem 0 .4rem}
+#coupled-lab dl div {padding:.7rem; background:#eef3f6}
+#coupled-lab dl div:nth-child(2) {background:#e2f4ef; color:#00594f}
+#coupled-lab dt {font-size:.9rem}
+#coupled-lab dd {font-size:clamp(1rem,1.6vw,1.2rem); font-weight:650; margin:.22em 0 0}
+#coupled-lab #cp-share {font-weight:600; color:#006354}
+@media (max-width:900px) {
+  #coupled-lab .cp-input, #coupled-lab dl {grid-template-columns:1fr}
+  #coupled-lab dl div {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.15em .6em}
+  #coupled-lab dd {margin:0}
+}
