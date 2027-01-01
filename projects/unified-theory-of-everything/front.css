@@ -1,0 +1,28 @@
+#front-lab[hidden], #front-lab:not([hidden]) + #front-static {display:none}
+#front-lab {
+  margin:1.5rem 0; padding:clamp(14px,3vw,28px);
+  border:1px solid var(--line); border-radius:6px;
+  background:#fff; color:#152f47; font-variant-numeric:tabular-nums;
+}
+#front-lab h3 {margin:0; font:1.55rem/1.2 Georgia,serif}
+#front-lab p {margin:.65rem 0 1.1rem; font-size:.98rem}
+#front-lab .front-controls {font-weight:600; color:#12555b}
+#front-frac {float:right}
+#front-edge {width:100%; height:36px; accent-color:#00695e; cursor:pointer; display:block; margin:0}
+#front-lab .front-numbers {display:flex; flex-wrap:wrap; gap:.4rem; margin: .45rem 0 .75rem}
+#front-lab .front-numbers div {
+  padding:.7rem .9rem; background:#f0f5f6; flex:1 1 9rem;
+  font-size:.91rem; font-weight:500;
+}
+#front-lab b {display:block; font-size:1.3rem; font-weight:650; line-height:1.4}
+#front-plot {display:block; width:100%; height:244px; font:13px system-ui,sans-serif; cursor:crosshair}
+#front-jumps {display:flex; gap:.45rem; margin: .45rem 0 1rem}
+#front-jumps button {
+  flex:1; color:#105953; cursor:pointer; padding:.4rem;
+  background:white; border:1px solid #517c78; border-radius:4px; min-height:44px;
+  font:600 .92rem system-ui,sans-serif;
+}
+#front-jumps button:hover {background:#edf7f5}
+#front-jumps button[aria-pressed=true] {background:#00695e; color:white}
+#front-lab :focus-visible {outline:3px solid #ba531a; outline-offset:3px}
+#front-lab #front-unit {font-size:.9rem; color:#465c6b; margin-bottom:0}
